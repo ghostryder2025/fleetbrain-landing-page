@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FleetBrain | AI Load Intelligence</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">FleetBrain</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how">How It Works</a>
+      <a href="#contact">Waitlist</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="badge">🚀 Launching Soon – Early Access Opening Soon</p>
+
+      <h1>AI That Tells You Which Loads Are Worth It</h1>
+
+      <p>
+        FleetBrain analyzes load board data in seconds and tells you if a load
+        is good, risky, or a waste of time.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#contact" class="btn primary">Join the Waitlist</a>
+        <a href="#features" class="btn secondary">See Features</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h3>AI Load Score</h3>
+      <div class="score green">87</div>
+      <p>Strong lane, fair rate, low risk</p>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <h2>Built for Freight Decisions</h2>
+    <p class="section-subtitle">
+      FleetBrain helps carriers, dispatchers, and owner-operators make faster,
+      smarter decisions before accepting freight.
+    </p>
+
+    <div class="features">
+      <div class="card">
+        <h3>Screenshot Load Analyzer</h3>
+        <p>
+          Take a screenshot of any load board and FleetBrain instantly scores it
+          for profitability and risk.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Smart Load Ratings</h3>
+        <p>
+          Green, yellow, and red ratings help you quickly spot strong loads,
+          risky loads, and bad deals.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Carrier Insights</h3>
+        <p>
+          Compare pay, miles, timing, lane quality, and risk before making a
+          decision.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="section dark">
+    <h2>How FleetBrain Works</h2>
+
+    <div class="steps">
+      <div>
+        <span>1</span>
+        <p>Enter load details or upload a screenshot.</p>
+      </div>
+
+      <div>
+        <span>2</span>
+        <p>FleetBrain analyzes rate, distance, timing, and risk.</p>
+      </div>
+
+      <div>
+        <span>3</span>
+        <p>You receive a simple load score and recommendation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo section">
+    <h2>Load Profit Preview</h2>
+    <p>Try a simple rate-per-mile estimate below.</p>
+
+    <div class="calculator">
+      <input type="number" id="rate" placeholder="Load pay ($)" />
+      <input type="number" id="miles" placeholder="Miles" />
+      <button onclick="calculate()">Calculate</button>
+      <h3 id="result">Rate per mile: $0.00</h3>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2>Join the FleetBrain Waitlist</h2>
+    <p>Be first to know when FleetBrain is ready for early users.</p>
+
+    <form onsubmit="joinWaitlist(event)">
+      <input type="text" id="name" placeholder="Your name" required />
+      <input type="email" id="email" placeholder="Your email" required />
+      <button type="submit">Join Waitlist</button>
+    </form>
+
+    <p id="message"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 FleetBrain. AI-powered freight intelligence.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
